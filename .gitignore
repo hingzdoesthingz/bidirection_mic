@@ -1,0 +1,22 @@
+# Virtual environment
+.ormia-venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Simulation outputs
+*.log
+*.npy
+*.npz
+*.h5
+*.vtu
+*.pvd
+*.xdmf
+*.msh
