@@ -3,6 +3,8 @@ Ormia-inspired rocking-beam microphone, PolyMUMPs version.
 Geometry follows Stalder (UT Austin, 2019) Table 3.1; transduction changed from
 AlN strain sensing to Poly0 capacitive electrodes under the beam ends.
 Units: um. Origin at beam center. 0.25 um grid.
+
+Made with help of Claude Code
 """
 import gdstk
 from shapely.geometry import box, Polygon, MultiPolygon, Point
