@@ -1,0 +1,6 @@
+klayout
+matplotlib
+numpy
+gdstk
+shapely
+ezdxf

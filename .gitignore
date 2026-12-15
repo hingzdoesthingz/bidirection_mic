@@ -20,3 +20,6 @@ Thumbs.db
 *.pvd
 *.xdmf
 *.msh
+
+# Report: separate git repo (Overleaf sync)
+report/
